@@ -1,0 +1,2 @@
+# HR-Statistical-Analysis-and-Trend-Identification
+An HR Analytics project using the IBM HR Analytics Employee Attrition &amp; Performance dataset to identify workforce trends and attrition patterns. Covers data cleaning, descriptive statistics, frequency analysis, visualisations, Pearson and Spearman correlations, hypothesis testing, and key evidence-based insights to support data-driven HR decisions.
